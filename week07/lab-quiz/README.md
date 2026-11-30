@@ -1,0 +1,9 @@
+# Lab 07 - Inventory Desk
+
+This program manages products using a dictionary.
+
+### Test Run
+I tested the sell command by selling 2 laptops from the inventory.
+
+### Change After Testing
+I added a stock check to prevent selling more items than available.
